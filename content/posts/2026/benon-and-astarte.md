@@ -22,7 +22,7 @@ Clean, unstained,\
 homes of Benon.
 
 Red, pink, green,\
-grounded and lean.
+grounded and lean.\
 polluted, scarred,\
 homes of Astarte.
 

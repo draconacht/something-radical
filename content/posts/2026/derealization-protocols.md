@@ -39,6 +39,8 @@ description: "(Experimental sci-fi) Protocols for individuals experiencing post-
 
 ## Protocol C - Correction
 
+>  This protocol runs the highest risk to cognitive safety. Once Correction is completed, stop reading Protocol C.
+
 - Open your eyes, they are closed.
 - If the above step did not work, you are in a non-dream orthogonal reality.
 - Brush your tongue against the upper palate to sense your Reality anchor. This process is far from infallible but is known to often cause ReRealization.
