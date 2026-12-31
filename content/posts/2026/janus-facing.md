@@ -62,9 +62,9 @@ most of the stuff above went into production code. most of the stuff here involv
 
 #### non-code items
 
-- switched from VSCode to Zed. much better, but still waiting for better low DPI rendering ;-;
+- switched from VSCode to Zed. much better, but still waiting for better low DPI rendering ;-; {it exists!}
 - co-ordinating and negotiating project requirements 
-- effective limited LLM usage. tried out MCPs but GitHub MCP auth is incorrigible
+- effective limited LLM usage. tried out MCPs but GitHub MCP auth is incorrigible {didn't do much more, but like $3 of deepseek creds were useful}
 - giving technical presentations for introducing new technology to teams
 - sharing specs with other teams, helping them in implementing their own projects, and an unfortunate amount of debugging on their behalf
 - overseeing the work of interns and helping them learn stuff
@@ -99,23 +99,23 @@ most of the stuff above went into production code. most of the stuff here involv
 
 - a custom ETL engine in Go, Rust, or both
 - more json-schema, OAS, SQL->schema codegen
-- a batteries included router in Go, with fiber or net/http
-- make an actual factual game
-- finish or develop upon at least some of my personal projects
-- do any frontend development whatsoever using TS / JS, even if i hate it
-- something involving graphics, because those are cool
-- RiiR
-- figure out something new to do AoC in 
-- overthink customising vim keybinds
+- a batteries included router in Go, with fiber or net/http {got bored of first 3 real quick}
+- make an actual factual game {hahahaha no}
+- finish or develop upon at least some of my personal projects {idk which one lmao}
+- do any frontend development whatsoever using TS / JS, even if i hate it {yeah no}
+- something involving graphics, because those are cool {wow ok no lol}
+- RiiR {check}
+- figure out something new to do AoC in {kind of but not really}
+- overthink customising vim keybinds {yeah did some of that}
 
 ### non-code plan things
 
-- played a lot of games last year (sts, silksong, yakuza0, ror2, cuphead, a few indie roguelikes, signalis, va11ha11a, halo2, oneshot, elden ring, etc.) sure wanna play more this year (looking at you, bg3). looking forward to sts2 and mewgenics coming out soon.
-- use discord / twitter less. go outside more (when it's not trying to kill you (very rare))
-- talk to more people in person and go to conferences
-- figure out my exit strategy from this job and how to not lose knowledge / talent in the process
-- do good things, probably actually volunteer somewhere
-- last year was stable for exercise stuff, want to reach new heights in '26
+- played a lot of games last year (sts, silksong, yakuza0, ror2, cuphead, a few indie roguelikes, signalis, va11ha11a, halo2, oneshot, elden ring, etc.) sure wanna play more this year (looking at you, bg3). looking forward to sts2 and mewgenics coming out soon. {check}
+- use discord / twitter less. go outside more (when it's not trying to kill you (very rare)) {nope, some progress but not enough}
+- talk to more people in person and go to conferences {getting somewhere with this}
+- figure out my exit strategy from this job and how to not lose knowledge / talent in the process {did that, best decision of the year}
+- do good things, probably actually volunteer somewhere {not really done anything there}
+- last year was stable for exercise stuff, want to reach new heights in '26 {some wins here}
 - finances were balanced in 2025 and should be balanced in 2026 as well all things considered
-- try to get into fencing, even if it's impossible
+- try to get into fencing, even if it's impossible {swimming instead, beggars / choosers etc.}
 - write more blog posts that suck less and get actual readers
